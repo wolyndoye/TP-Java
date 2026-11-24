@@ -1,0 +1,13 @@
+public class Calcul {
+
+    public static void main(String[]args) {
+        int a = 10;
+        int b = 3;
+
+        System.out.println("Addition :" + (a + b));
+        System.out.println("Soustraction :" + (a - b));
+        System.out.println("Multiplication :" + (a * b));
+        System.out.println("Division entiere :" + (a / b));
+        System.out.println("Reste de la division (modulo) :" + (a % b));
+    }
+}
